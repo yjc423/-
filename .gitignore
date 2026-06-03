@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+
+# 编译产物
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# Debug / Release 目录
+Debug/
+Release/
+x64/
+x86/
